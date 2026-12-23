@@ -1,0 +1,33 @@
+{
+ "n": 3928,
+ "name": "Loan Diary",
+ "function": "financial diary of interest & loans with timeline, milestones and monthly retrospective",
+ "palette": "#fb923c",
+ "layout": "rail",
+ "port": 39280,
+ "defaults": [
+  48.0,
+  3.0,
+  5400.0,
+  4500.0
+ ],
+ "result": [
+  900.0,
+  300.0,
+  16.67,
+  16.0
+ ],
+ "inputs": [
+  "Diary entries",
+  "Months covered",
+  "Total money in",
+  "Total money out"
+ ],
+ "outputs": [
+  "Net over the period",
+  "Average net per month",
+  "Kept share of money in (%)",
+  "Entries per month"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"16\" y=\"38\" width=\"88\" height=\"58\" rx=\"6\" fill=\"none\" stroke=\"#fb923c\" stroke-width=\"8\"/><path d=\"M16 38 L28 18 H92 L104 38 M44 66 H76\" fill=\"none\" stroke=\"#fb923c\" stroke-width=\"7\"/></svg>"
+}
