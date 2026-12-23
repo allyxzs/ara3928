@@ -1,0 +1,10 @@
+name: ara3928
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Loan Diary — financial diary of interest & loans with timeline, milestones and monthly retrospective (ARA 3928, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3928:
+    main: src/main.cr
